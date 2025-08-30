@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+tensorflow
+torch
+transformers
+pillow
+playwright
+trafilatura
+
